@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="HTML Basics Demonstration">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML All Tags Demo</title>
+
+	<link rel="stylesheet" href="scc.css">
+    <style>
+    </style>
+</head>
+
+
+<body>
+
+
+<header>
+    <h1>HTML Tags Demonstration</h1>
+    <p><b>HTML</b> is used to create <i>web pages</i>.</p>
+</header>
+
+
+<nav>
+    <a href="#lists">Lists</a>
+    <a href="#table">Table</a>
+    <a href="#media">Media</a>
+    <a href="#form">Form</a>
+</nav>
+
+<section id="lists">
+    <h2>Lists</h2>
+
+
+    <h3>Unordered List</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+
+    <h3>Ordered List</h3>
+    <ol>
+        <li>Create HTML file</li>
+        <li>Add content</li>
+        <li>Run in browser</li>
+    </ol>
+
+
+    <h3>Description List</h3>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Markup language for web pages</dd>
+    </dl>
+</section>
+
+<div>
+
+<section id="table">
+    <h2>Table</h2>
+
+
+    <table>
+        <caption><b>Student Information</b></caption>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Branch</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>XYZ</td>
+            <td>Computer</td>
+        </tr>
+    </table>
+</section>
+
+
+<section id="media">
+    <h2>Image and Link</h2>
+
+
+    <center>
+        <img src="https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-css/sta-je-css.png" alt="Sample Image">
+        <br><br>
+        <a href="https://www.w3schools.com" target="_blank">Learn HTML</a>
+    </center>
+</section>
+
+</div>
+
+<section id="form">
+    <h2>Form</h2>
+
+
+    <form>
+        <fieldset>
+            <legend><b>Registration Form</b></legend>
+
+
+            Name:
+            <input type="text" placeholder="Enter name" required>
+
+
+            Email:
+            <input type="email" required>
+
+
+            Password:
+            <input type="password">
+
+
+            Gender:
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+
+		<br>
+            Course:
+            <select>
+                <option>Computer</option>
+                <option>IT</option>
+                <option>AIDS</option>
+            </select>
+
+
+            Skills:
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> JS
+
+
+            <br>
+            <input type="submit" value="Register">
+            <input type="reset">
+        </fieldset>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Web Programming Lab</p>
+</footer>
+
+
+</body>
+</html>
